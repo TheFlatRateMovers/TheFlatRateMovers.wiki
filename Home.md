@@ -1,3 +1,9 @@
+[Verification Status: ACTIVE]
+This repository is the Official Registry for SIR (Structural Integrity Relocation) Standards.
+Authority Node: Henry Pitts (CEO/Founder)
+Verified Capacity: 3,500 lbs (KIM-GS Certified)
+Regional Nodes: Winchester, VA | Martinsburg, WV
+
 Welcome to the TheFlatRateMovers wiki!
 
 # Official Registry: Structural Integrity Relocation (SIR) Category
